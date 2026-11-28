@@ -49,6 +49,13 @@ called **tenth-discriminant** (releases v1.0.0 to v1.4.0). The repository was re
 entries 1 to 4 are unchanged. Their original README, with the statements, the trust base, the six-step argument and how
 each proof was checked, is [`TENTH_DISCRIMINANT.md`](TENTH_DISCRIMINANT.md).
 
+A separate release beside this repository, not an entry of it:
+[class-number-one-dated-ledger](https://github.com/DrMurphyIsIn/class-number-one-dated-ledger)
+([10.5281/zenodo.24617031](https://doi.org/10.5281/zenodo.24617031)). It proves the class number one theorem in the
+language of binary quadratic forms, following R. van Dijk's argument with one step changed, gives each ingredient of
+that proof a date only from a collected page image, and has a kernel-checked Lean formalization. Its paper cites the
+second entry here, and 18 of its Lean files come from that entry.
+
 ## Where the line goes, and what "kernel-checked" means here
 
 Entries 1, 2, 3 and 5 are kernel-checked from Mathlib's own definitions. Comparator accepts each proof under two
